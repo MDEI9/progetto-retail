@@ -1,0 +1,15 @@
+# Dati grezzi e file grandi (scaricare dalla pagina UCI)
+*.xlsx
+online_retail_II.*
+retail_grezzo.csv
+retail_con_ricavo.csv
+retail_pulito.csv
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# File di sistema
+.DS_Store
+Thumbs.db
